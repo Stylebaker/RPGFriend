@@ -131,6 +131,13 @@
     gap: 10px;
   }
 
+  button.char-card {
+    font-family: inherit;
+    width: 100%;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+
   .char-card {
     background: var(--panel);
     border: 1px solid var(--border);
@@ -139,6 +146,10 @@
     cursor: pointer;
     transition: all 0.2s;
     text-align: left;
+    -webkit-tap-highlight-color: rgba(201,148,58,0.2);
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
   }
   .char-card:hover {
     border-color: var(--gold);
@@ -325,6 +336,8 @@
     display: flex;
     align-items: flex-start;
     gap: 12px;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgba(201,148,58,0.1);
   }
 
   .choice-btn:hover:not(:disabled) {
@@ -371,6 +384,7 @@
     cursor: pointer;
     transition: all 0.2s;
     border-radius: 3px;
+    touch-action: manipulation;
   }
 
   .btn:hover {
@@ -467,7 +481,7 @@
     <div class="class-group">
       <div class="class-label">⚔ Brute / Heavy — High strength, low speed &amp; stealth</div>
       <div class="char-grid">
-        <div class="char-card" onclick="selectChar('Benacus')" id="card-Benacus">
+        <button class="char-card" ontouchstart="" onclick="selectChar('Benacus')" id="card-Benacus" type="button">
           <div class="char-name">Benacus</div>
           <div class="char-stats">The Iron Warden of the North. His warhammer has shattered siege gates.</div>
           <div class="stat-bar">
@@ -478,8 +492,8 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SPD</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
-        <div class="char-card" onclick="selectChar('Matthriol')" id="card-Matthriol">
+        </button>
+        <button class="char-card" ontouchstart="" onclick="selectChar('Matthriol')" id="card-Matthriol" type="button">
           <div class="char-name">Matthriol</div>
           <div class="char-stats">Berserker of the Ashen Wastes. Battle-rage makes him near unstoppable.</div>
           <div class="stat-bar">
@@ -490,14 +504,14 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SPD</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
+        </button>
       </div>
     </div>
 
     <div class="class-group">
       <div class="class-label">🛡 Balanced / Knight — Versatile, no major weakness</div>
       <div class="char-grid">
-        <div class="char-card" onclick="selectChar('Adamux')" id="card-Adamux">
+        <button class="char-card" ontouchstart="" onclick="selectChar('Adamux')" id="card-Adamux" type="button">
           <div class="char-name">Adamux</div>
           <div class="char-stats">Knight-Commander of the Silver Order. Trained for any battlefield.</div>
           <div class="stat-bar">
@@ -508,8 +522,8 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SPD</span>
             <div class="stat-pip green-fill"></div><div class="stat-pip green-fill"></div><div class="stat-pip green-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
-        <div class="char-card" onclick="selectChar('Mitchangelo')" id="card-Mitchangelo">
+        </button>
+        <button class="char-card" ontouchstart="" onclick="selectChar('Mitchangelo')" id="card-Mitchangelo" type="button">
           <div class="char-name">Mitchangelo</div>
           <div class="char-stats">Wandering paladin. Blessed blade, unyielding faith, tactical mind.</div>
           <div class="stat-bar">
@@ -520,14 +534,14 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SPD</span>
             <div class="stat-pip green-fill"></div><div class="stat-pip green-fill"></div><div class="stat-pip green-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
+        </button>
       </div>
     </div>
 
     <div class="class-group">
       <div class="class-label">🗡 Guard / Police — Great defense, poor at sneaking</div>
       <div class="char-grid">
-        <div class="char-card" onclick="selectChar('Klotz')" id="card-Klotz">
+        <button class="char-card" ontouchstart="" onclick="selectChar('Klotz')" id="card-Klotz" type="button">
           <div class="char-name">Klotz</div>
           <div class="char-stats">City Watch Captain. Iron discipline and a shield that never breaks.</div>
           <div class="stat-bar">
@@ -538,8 +552,8 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SNK</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
-        <div class="char-card" onclick="selectChar('Kochburn')" id="card-Kochburn">
+        </button>
+        <button class="char-card" ontouchstart="" onclick="selectChar('Kochburn')" id="card-Kochburn" type="button">
           <div class="char-name">Kochburn</div>
           <div class="char-stats">Royal Gate Warden. Intimidating presence, expert crowd control.</div>
           <div class="stat-bar">
@@ -550,14 +564,14 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">SNK</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
+        </button>
       </div>
     </div>
 
     <div class="class-group">
       <div class="class-label">🌑 Sneak / Fast — High speed &amp; stealth, fragile in direct combat</div>
       <div class="char-grid">
-        <div class="char-card" onclick="selectChar('Sir Josh')" id="card-Sir Josh">
+        <button class="char-card" ontouchstart="" onclick="selectChar('Sir Josh')" id="card-Sir Josh" type="button">
           <div class="char-name">Sir Josh</div>
           <div class="char-stats">Shadow-knight turned rogue. Vanishes before his enemies can blink.</div>
           <div class="stat-bar">
@@ -568,8 +582,8 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">STR</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
-        <div class="char-card" onclick="selectChar('Sir Jace')" id="card-Sir Jace">
+        </button>
+        <button class="char-card" ontouchstart="" onclick="selectChar('Sir Jace')" id="card-Sir Jace" type="button">
           <div class="char-name">Sir Jace</div>
           <div class="char-stats">Phantom of the eastern roads. Poison blade, silent step, quick kill.</div>
           <div class="stat-bar">
@@ -580,7 +594,7 @@
             <span style="font-size:11px;color:var(--text-dim);margin-right:4px;font-family:'Cinzel',serif;">STR</span>
             <div class="stat-pip red-fill"></div><div class="stat-pip red-fill"></div><div class="stat-pip"></div><div class="stat-pip"></div><div class="stat-pip"></div>
           </div>
-        </div>
+        </button>
       </div>
     </div>
 
@@ -629,7 +643,6 @@ const CHARS = {
 
 let gs = {};
 
-function getClass(name) { return CHARS[name].class; }
 function isHeavy(n) { return CHARS[n].class === 'Brute/Heavy'; }
 function isKnight(n) { return CHARS[n].class === 'Knight'; }
 function isGuard(n) { return CHARS[n].class === 'Guard'; }
@@ -747,4 +760,469 @@ const RANDOM_ENCOUNTERS = [
       }},
       { text:'Scale a nearby tree and wait them out.', hint:'Sneak/Climb check', action:()=>{
         if(isRogue(gs.name)){ showOutcome('combat','Combat','Mountain Pass',text,'good',`You vanish into the branches. The wolves move on, none the wiser.`,[{text:'Descend and continue.',next:'ch2_fork'}]); }
-        else { damage(1); showOutcome('combat','Combat','Mountain Pass',text,'bad',`You
+        else { damage(1); showOutcome('combat','Combat','Mountain Pass',text,'bad',`Your heavy gear makes the climb slow. <span style="color:#ff6060">−1 HP</span>.`,[{text:'Continue, bleeding.',next:'ch2_fork'}]); }
+      }},
+    ]});
+  },
+  () => {
+    const text = `A hooded <strong>wandering merchant</strong> appears from the fog, cart laden with wares. He eyes your weapons warily.`;
+    renderScene({badge:'social',badgeText:'⬡ Merchant',location:'Foggy Road',text,choices:[
+      { text:'Browse his goods. (Costs 5 gold)', hint:'Spend gold for supplies', action:()=>{
+        if(gs.gold>=5){ addGold(-5); heal(1); addItem('Healing Draught');
+          showOutcome('treasure','Merchant','Foggy Road',text,'good',`You purchase a healing draught. <span style="color:#ff6060">−5 gold</span>, <span style="color:#90d060">+1 HP</span>, gained <span class="highlight">Healing Draught</span>.`,[{text:'Part ways.',next:'ch2_fork'}]);
+        } else { showOutcome('treasure','Merchant','Foggy Road',text,'neutral',`You don't have enough gold. The merchant shrugs and wheels away.`,[{text:'Continue.',next:'ch2_fork'}]); }
+      }},
+      { text:'Ask about the road ahead.', action:()=>{
+        gs.flags.merchantInfo=true;
+        showOutcome('social','Merchant','Foggy Road',text,'good',`He leans in. <em>"The bridge at Thornwall is watched — Lord Varek's men. There's a goat path two miles east that avoids them."</em>`,[{text:'Thank him and move on.',next:'ch2_fork'}]);
+      }},
+      { text:'Intimidate him into giving you supplies for free.', requires:'heavy', hint:'Heavy/Knight only', action:()=>{
+        addItem('Stolen Rations'); addGold(3); gs.flags.banditRep=true;
+        showOutcome('social','Merchant','Foggy Road',text,'bad',`He hands over rations and coins with trembling hands. <span class="highlight">+3 gold, +Stolen Rations</span>. But he'll tell the next guardpost about you.`,[{text:'March on.',next:'ch2_fork'}]);
+      }},
+    ]});
+  },
+  () => {
+    const text = `You come upon a <strong>ruined shrine</strong> to the old gods. A stone altar burns with pale blue flame. Strange runes pulse around its base.`;
+    renderScene({badge:'fate',badgeText:'⚡ Fate',location:'Old Shrine',text,choices:[
+      { text:'Touch the flame and offer a prayer.', action:()=>{
+        const r = rollD6();
+        if(r>3){ heal(2); showOutcome('fate','⚡ Fate','Old Shrine',text,'good',`The flame licks your hand without burning. <span style="color:#90d060">+2 HP</span>. The gods favor you.`,[{text:'Move on, blessed.',next:'ch2_fork'}]); }
+        else { damage(1); showOutcome('fate','⚡ Fate','Old Shrine',text,'bad',`The flame burns cold. <span style="color:#ff6060">−1 HP</span>. Perhaps you were found wanting.`,[{text:'Retreat.',next:'ch2_fork'}]); }
+      }},
+      { text:'Leave an offering of gold.', action:()=>{
+        if(gs.gold>=3){ addGold(-3); heal(1); addItem('Rune Stone');
+          showOutcome('fate','⚡ Fate','Old Shrine',text,'good',`The flame flares and a carved rune stone rolls to your feet. <span class="highlight">−3 gold, +1 HP, +Rune Stone</span>.`,[{text:'Take the stone and go.',next:'ch2_fork'}]);
+        } else { showOutcome('fate','⚡ Fate','Old Shrine',text,'neutral',`You have nothing worthy to offer. The flame dims.`,[{text:'Continue.',next:'ch2_fork'}]); }
+      }},
+      { text:'Study the runes but do not touch.', action:()=>{
+        gs.flags.knewRunes=true;
+        showOutcome('fate','⚡ Fate','Old Shrine',text,'neutral',`You copy the runes onto a scrap of cloth. You have a feeling they will be useful.`,[{text:'Move on.',next:'ch2_fork'}]);
+      }},
+    ]});
+  }
+];
+
+function loadScene(id) {
+  gs.chapter++;
+  const c = gs.name;
+  const scenes = {
+    'start': {
+      location:'Vaelthorn — Village of Ashford',
+      badge:'travel', badgeText:'Chapter I: The Call',
+      text:`The village of Ashford has been burning for three days.<br><br>
+      You are <strong>${c}</strong>, ${CHARS[c].class} of some renown, passing through when you find the elders huddled in the last standing inn.
+      Their spokesman, grey-bearded <strong>Aldric</strong>, grabs your sleeve.<br><br>
+      <em>"A warlord — <strong>Lord Varek</strong> — has seized Thornwall Keep and marches south, burning every village that refuses to swear fealty.
+      A resistance gathers in the <strong>Greywood Forest</strong>, but the only road passes through his patrols.
+      Will you carry word to them? And gods willing — lead them?"</em>`,
+      choices:[
+        { text:'"I will do it. The people of Ashford deserve better."', hint:'The heroic path', next:'ch1_accept' },
+        { text:'"What is in it for me?"', hint:'The pragmatic path', next:'ch1_haggle' },
+        { text:'"I need to scout the road before I commit."', next:'ch1_scout' },
+      ]
+    },
+    'ch1_accept': {
+      location:'Ashford — Outskirts',
+      text:`Aldric presses a worn <strong>iron medallion</strong> into your palm — the sign of the resistance. <em>"Show this to Captain Lysa Greenveil. She will know you are a friend."</em><br><br>
+      You pocket it and set off at dawn, the smoke of Ashford at your back.`,
+      choices:[
+        { text:'Take the main road — fastest route.', next:'ch2_road_ambush' },
+        { text:'Cut through the hills — safer but longer.', next:'ch2_hills' },
+      ]
+    },
+    'ch1_haggle': {
+      location:'Ashford — The Last Inn',
+      text:`Aldric confers with the elders. <em>"We can offer thirty gold pieces and the fastest horse in our stable. It is all we have left."</em>`,
+      choices:[
+        { text:'Accept the deal.', action:()=>{ addGold(30); addItem("Aldric's Horse"); loadScene('ch1_accept'); } },
+        { text:'"Fifty gold, or I walk."', next:'ch1_counter' },
+      ]
+    },
+    'ch1_counter': {
+      location:'Ashford — The Last Inn',
+      text:`Aldric's expression hardens. <em>"We cannot. People are dying, ${c}. If gold is all that moves you — then we are already lost."</em><br><br>His words hang in the smoky air.`,
+      choices:[
+        { text:'"...Fine. Thirty gold. I will do it."', action:()=>{ addGold(30); addItem("Aldric's Horse"); loadScene('ch1_accept'); } },
+        { text:'Walk out without a word.', next:'ch1_refuse' },
+      ]
+    },
+    'ch1_refuse': {
+      location:'Ashford — The Road North',
+      text:`Behind you, an elder woman begins to weep. The sound follows you longer than it should.<br><br>
+      Three hours north, a patrol of six of Varek's soldiers blocks the road. There is no avoiding them.`,
+      choices:[
+        { text:'Fight your way through.', next:'ch2_solo_fight' },
+        { text:'Bluff your way past as a travelling merchant.', next:'ch2_bluff' },
+      ]
+    },
+    'ch1_scout': {
+      location:'Ashford — Outskirts',
+      text:`You spend the morning watching from a hilltop. Varek's patrols are methodical — a squad of six every two hours. Between them, gaps large enough for a careful traveler.<br><br>
+      You return to Aldric. <em>"I will go,"</em> you say. <em>"But I will do it my way."</em> He hands you the iron medallion.`,
+      choices:[
+        { text:'Move during the patrol gaps.', hint:'Best for Rogue/Knight', next:'ch2_stealth_route' },
+        { text:'Take the main road and deal with what comes.', next:'ch2_road_ambush' },
+      ]
+    },
+    'ch2_road_ambush': {
+      badge:'combat',badgeText:'⚔ Ambush',
+      location:"King's Road — Mile Twelve",
+      text:`A league from Greywood, the road dips into a narrow gorge. Three archers rise from the ridge. A sergeant steps into the road.<br><br>
+      <em>"Halt. Varek's law — all travelers are to be searched and questioned. On your knees."</em>`,
+      choices:[
+        { text:'Charge the sergeant directly.', hint:'High risk — best for Heavy', action:()=>{
+          if(isHeavy(c)){ addGold(15); showOutcome('combat','⚔ Combat',"King's Road",`You charge...`,'good',`Your charge is terrifying. He trips; his men scatter. <span class="highlight">+15 gold</span>.`,[{text:'Press on.',next:'ch2_fork'}]); }
+          else { damage(2); showOutcome('combat','⚔ Combat',"King's Road",`The archers find their range.`,'bad',`You reach him but take two arrows. <span style="color:#ff6060">−2 HP</span>.`,[{text:'Limp onward.',next:'ch2_fork'}]); }
+        }},
+        { text:'Raise your hands and submit to questioning.', next:'ch2_questioned' },
+        { text:"Dive into the gorge wall's shadow.", requires:'sneak', hint:'Rogue only', action:()=>{
+          gs.flags.escapedPatrol=true;
+          showOutcome('travel','Escape',"King's Road",'The gorge walls...','good',`You melt into the shadows before a single arrow flies. They grow frustrated and leave.`,[{text:'Slip away.',next:'ch2_fork'}]);
+        }},
+      ]
+    },
+    'ch2_questioned': {
+      location:"King's Road — Patrol Checkpoint",
+      text:`The sergeant looks you up and down. <em>"Where are you headed? State your business."</em> One of his men rifles through your pack.`,
+      choices:[
+        { text:'"Travelling merchant, heading to Greyford market."', action:()=>{
+          if(!gs.flags.banditRep && (isKnight(c)||isGuard(c))){ showOutcome('social','Bluff','Checkpoint','He squints...','good',`Your bearing is convincing. He waves you through.`,[{text:'Walk calmly past.',next:'ch2_fork'}]); }
+          else { damage(1); addGold(-5); showOutcome('social','Caught','Checkpoint','He narrows his eyes.','bad',`He doesn't buy it. They take five gold and rough you up. <span style="color:#ff6060">−1 HP, −5 gold</span>.`,[{text:'Stumble onward.',next:'ch2_fork'}]); }
+        }},
+        { text:'Flash the iron medallion.', hint:'Dangerous gamble', action:()=>{
+          damage(2);
+          showOutcome('combat','Caught','Checkpoint','His eyes go wide.','bad',`Wrong call. He grabs it and whistles for reinforcements. You fight free. <span style="color:#ff6060">−2 HP</span>. The medallion is gone.`,[{text:'Flee into the trees.',next:'ch2_fork_nomedal'}]);
+        }},
+      ]
+    },
+    'ch2_hills': {
+      location:'The Grey Hills',
+      text:`The hills are beautiful and desolate — ancient standing stones in the fog, ravens overhead. Safe from patrols.<br><br>
+      On the second night you find a small <strong>campfire</strong>. A wounded soldier wearing no colors you recognize looks up, hand on his sword.`,
+      choices:[
+        { text:'Approach peacefully. "Easy — I mean you no harm."', next:'ch2_wounded_soldier' },
+        { text:"Demand to know whose colors he serves.", next:'ch2_wounded_demand' },
+        { text:'Slip past without engaging.', requires:'sneak', hint:'Rogue only', action:()=>{
+          showOutcome('travel','Shadow','Grey Hills','You circle wide...','good',`You move through the heather without a sound.`,[{text:'Continue to Greywood.',next:'ch2_fork'}]);
+        }},
+      ]
+    },
+    'ch2_wounded_soldier': {
+      location:'Grey Hills — Campfire',
+      text:`He relaxes slightly. His right side is wrapped in bloody cloth. <em>"You're not Varek's,"</em> he says.<br><br>
+      His name is <strong>Edwyn</strong>, a resistance scout. <em>"Lysa will want my patrol route report, but I cannot walk. Can you carry it to her?"</em>`,
+      choices:[
+        { text:'Agree, and help bandage his wounds.', action:()=>{ gs.flags.edwynReport=true; heal(1);
+          showOutcome('social','Alliance','Campfire','You tear cloth for bandages...','good',`He presses an <strong>antitoxin vial</strong> into your hand. <span class="highlight">+Antitoxin, +1 HP</span>.`,[{text:'Press on to Greywood.',next:'ch2_fork'}]);
+        }},
+        { text:'Take his report but leave — time is short.', action:()=>{ gs.flags.edwynReport=true;
+          showOutcome('social','Alliance','Campfire','He nods.','neutral',`<em>"Just... get it to her."</em>`,[{text:'Continue.',next:'ch2_fork'}]);
+        }},
+      ]
+    },
+    'ch2_wounded_demand': {
+      location:'Grey Hills — Campfire',
+      text:`He bristles, then winces as his wound pulls. <em>"Resistance. And unless you're one of Varek's dogs, that means we're on the same side."</em>`,
+      choices:[
+        { text:'"Resistance? Good. I am heading to Greywood."', next:'ch2_wounded_soldier' },
+        { text:'Leave him and move on.', next:'ch2_fork' },
+      ]
+    },
+    'ch2_stealth_route': {
+      location:'Patrol Gap — Eastern Trail',
+      text:`You time the patrol rotation perfectly. The soldiers never see you.<br><br>
+      An hour in, you discover a <strong>cache</strong> hidden beneath a false boulder. A note reads: <em>For any friend who finds this.</em>`,
+      choices:[
+        { text:'Take everything.', action:()=>{ addGold(20); addItem('Resistance Cache'); heal(1);
+          showOutcome('treasure','Cache','Eastern Trail','You empty the cache...','good',`Inside: 20 gold, bandages, and rations. <span class="highlight">+20 gold, +1 HP, +Resistance Cache</span>.`,[{text:'Continue.',next:'ch2_fork'}]);
+        }},
+        { text:'Take the medical supplies and leave the gold.', action:()=>{ heal(2); addItem('Field Medkit');
+          showOutcome('treasure','Cache','Eastern Trail','You take what you need...','good',`The resistance will need that gold more. <span class="highlight">+Field Medkit, +2 HP</span>.`,[{text:'Move on.',next:'ch2_fork'}]);
+        }},
+      ]
+    },
+    'ch2_solo_fight': {
+      badge:'combat',badgeText:'⚔ Combat',
+      location:"King's Road",
+      text:`Six of them, one of you. You draw your ${CHARS[c].flavor} and step into fighting stance.`,
+      choices:[
+        { text:'Focus on the leader — kill the head, scatter the body.', action:()=>{
+          const dmg = isHeavy(c)?1:isKnight(c)?2:3; damage(dmg);
+          if(gs.hp>0){ addGold(12); showOutcome('combat','Victory',"King's Road",'The leader falls...','good',`You cut down the sergeant. His men scatter. <span style="color:#ff6060">-${dmg} HP</span>. <span class="highlight">+12 gold</span>.`,[{text:'Move on.',next:'ch2_fork'}]); }
+        }},
+        { text:'Fight defensively and create an opening to run.', action:()=>{
+          damage(isGuard(c)?1:2);
+          if(gs.hp>0){ showOutcome('combat','Escape',"King's Road",'You hold them off...','neutral',`You take cuts but create an opening and sprint. <span style="color:#ff6060">-${isGuard(c)?1:2} HP</span>.`,[{text:'Limp onward.',next:'ch2_fork'}]); }
+        }},
+      ]
+    },
+    'ch2_bluff': {
+      location:"King's Road — Patrol Stop",
+      text:`You straighten up, adopt a merchant's posture, and pray they don't look too hard at your weapons.`,
+      choices:[
+        { text:'"Just a wandering smith. Those blades are my samples."', action:()=>{
+          if(isRogue(c)||isKnight(c)){ showOutcome('social','Bluff','Road Patrol','They squint...','good',`They grumble and wave you on.`,[{text:'Walk on casually.',next:'ch2_fork'}]); }
+          else { damage(1); showOutcome('social','Caught','Road Patrol','The sergeant scoffs.','bad',`<em>"Smith? With those arms?"</em> You fight free. <span style="color:#ff6060">-1 HP</span>.`,[{text:'Escape into the trees.',next:'ch2_fork'}]); }
+        }},
+      ]
+    },
+    'ch2_fork': {
+      location:'Edge of the Greywood',
+      text:`The <strong>Greywood Forest</strong> rises before you — ancient oaks wider than houses, the canopy turning noon to dusk.<br><br>
+      A challenge from the trees: <em>"Who walks in the Greywood?"</em>`,
+      choices:[
+        { text:"Show the iron medallion and call back Aldric's name.", action:()=>{
+          showOutcome('social','Ally','Greywood Edge','A figure steps out...','good',`A woman in forest green lowers her crossbow. <em>"You came from Ashford? Gods be thanked. Come — Lysa needs to hear everything."</em>`,[{text:'Follow her into the camp.',next:'ch3_camp'}]);
+        }},
+        { text:'"A friend of the people!"', action:()=>{
+          if(!gs.flags.lostMedal){ showOutcome('social','Ally','Greywood Edge','A pause...','good',`A tense moment — then she nods and leads you in.`,[{text:'Follow.',next:'ch3_camp'}]); }
+          else { showOutcome('social','Tense','Greywood Edge','The voice sharpens.','neutral',`Without the medallion it takes twenty minutes before they believe you.`,[{text:'Enter the camp.',next:'ch3_camp'}]); }
+        }},
+      ]
+    },
+    'ch2_fork_nomedal': {
+      location:'Greywood Edge',
+      text:`You reach the Greywood without the medallion, wounded and wary. A challenge comes from the trees.`,
+      choices:[
+        { text:'"Aldric of Ashford sent me. I lost the medallion fighting Varek\'s men."', action:()=>{
+          gs.flags.lostMedal=true;
+          showOutcome('social','Tense','Greywood','You tell your story...','neutral',`It takes convincing. They search you thoroughly. Eventually a scout leads you to Lysa.`,[{text:'Enter the camp.',next:'ch3_camp'}]);
+        }},
+      ]
+    },
+    'ch3_camp': {
+      badge:'social', badgeText:'Chapter III: Greywood',
+      location:'Greywood — Resistance Camp',
+      text:`<strong>Captain Lysa Greenveil</strong> is young — mid-twenties — but her people move with trained efficiency. Sharp green eyes, calculating.<br><br>
+      <em>"So. Ashford sent you. That means Varek is closer than we thought."</em> She spreads a rough map. <em>"He holds Thornwall Keep. We have two hundred fighters — not enough to storm it. But there is another way. An old water gate, unguarded, leads to the eastern tower. If someone got inside and opened the main gate from within..."</em><br><br>
+      She looks at you.`,
+      choices:[
+        { text:'"I will infiltrate the keep alone."', hint:'High risk. Best for Rogue', next:'ch4_infiltrate' },
+        { text:'"We go as a small strike team."', next:'ch4_team' },
+        { text:'"Tell me everything about Varek first."', next:'ch3_intel' },
+      ]
+    },
+    'ch3_intel': {
+      location:'Greywood — Command Tent',
+      text:`<em>"Varek was once a knight of the realm — stripped of his title for burning a village. Now he burns them for sport and calls it taxation.</em><br><br>
+      <em>Three lieutenants: Grimshaw the torturer, Sera the sorceress, and a man called Coldwall. Coldwall is the dangerous one. He plans every campaign."</em><br><br>
+      ${gs.flags.edwynReport?`You share Edwyn's patrol report. Lysa's eyes go wide. <em>"There's a gap in the southern patrol. We can use this."</em> <span class="highlight">Intel gained.</span>`:''}`,
+      choices:[
+        { text:'"The water gate plan — let\'s do it."', next:'ch4_team' },
+        { text:'"I will go in alone."', next:'ch4_infiltrate' },
+      ]
+    },
+    'ch4_infiltrate': {
+      badge:'fate',badgeText:'Chapter IV: Thornwall',
+      location:'Thornwall Keep — Water Gate',
+      text:`The water gate is a rusted portcullis half-submerged in black water. You wade in alone, ${CHARS[c].flavor} held above your head.<br><br>
+      Inside: a long stone corridor. Torch light ahead. Two guards playing dice at a table.`,
+      choices:[
+        { text:'Take them both out silently.', requires:'sneak', hint:'Rogue only', action:()=>{
+          gs.flags.silentEntry=true;
+          showOutcome('combat','Silent Kill','Water Gate','You move like a shadow...','good',`Two precise strikes. Neither man makes a sound.`,[{text:'Advance to the gatehouse.',next:'ch4_gatehouse'}]);
+        }},
+        { text:'Knock over a torch down the other corridor as a distraction.', action:()=>{
+          gs.flags.distractedGuards=true;
+          showOutcome('travel','Distraction','Water Gate','A distant clatter...','good',`Both guards go to investigate. You slip past.`,[{text:'Find the gatehouse.',next:'ch4_gatehouse'}]);
+        }},
+        { text:'Rush them before they can raise an alarm.', action:()=>{
+          if(isHeavy(c)||isKnight(c)){ addGold(8); showOutcome('combat','Quick Strike','Water Gate','You explode into the room...','good',`Both guards down in seconds. <span class="highlight">+8 gold</span>.`,[{text:'Move.',next:'ch4_gatehouse'}]); }
+          else { damage(2); showOutcome('combat','Brawl','Water Gate','One shouts before you reach him.','bad',`An alarm bell rings. <span style="color:#ff6060">-2 HP</span>. Minutes before the keep mobilizes.`,[{text:'Run to the gatehouse.',next:'ch4_gatehouse_alert'}]); }
+        }},
+      ]
+    },
+    'ch4_team': {
+      badge:'combat',badgeText:'Chapter IV: Thornwall',
+      location:'Thornwall Keep — Approach',
+      text:`You, Lysa, and three fighters circle the keep under darkness. The water gate is already open — her scouts cut the chain.<br><br>
+      Inside, you move fast. A patrolling guard rounds a corner and stops dead. His hand goes to his horn.`,
+      choices:[
+        { text:'Tackle him before he blows it.', action:()=>{
+          if(!isHeavy(c)&&!isKnight(c)){ damage(1); }
+          gs.flags.alertStatus = !(isHeavy(c)||isKnight(c));
+          showOutcome('combat','Intercept','Keep Corridor','You launch forward...',isHeavy(c)||isKnight(c)?'good':'bad',
+          isHeavy(c)||isKnight(c)?`You slam into him like a battering ram. No alarm.`:`You reach him but the horn sounds. <span style="color:#ff6060">-1 HP</span>.`,
+          [{text:'Move to the gatehouse.',next:gs.flags.alertStatus?'ch4_gatehouse_alert':'ch4_gatehouse'}]);
+        }},
+        { text:"Lysa puts an arrow through his throat.", action:()=>{
+          showOutcome('combat','Silence','Keep Corridor','She draws and looses in one motion.','neutral',`Clean and cold. The horn stays unblown. You press on.`,[{text:'Continue.',next:'ch4_gatehouse'}]);
+        }},
+      ]
+    },
+    'ch4_gatehouse': {
+      location:'Thornwall Keep — Gatehouse',
+      text:`The gatehouse smells of oil and iron. The great winch for the main gate stands in the center.<br><br>
+      At the far end, <strong>Coldwall</strong> sits at a writing desk, facing away. He does not hear you yet.<br><br>
+      Varek's chief strategist. He must be dealt with.`,
+      choices:[
+        { text:'Strike him down from behind.', action:()=>{
+          if(isRogue(c)){ gs.flags.coldwallDead=true; showOutcome('combat','Assassination','Gatehouse','Swift and precise...','good',`He slumps without a sound. His maps scatter — Varek's planned campaign routes.`,[{text:'Work the winch.',next:'ch4_final'}]); }
+          else { damage(1); gs.flags.coldwallDead=true; showOutcome('combat','Messy Kill','Gatehouse','He senses you at the last instant...','bad',`A brief struggle — loud. <span style="color:#ff6060">-1 HP</span>. He is dead. But the noise may have carried.`,[{text:'Work the winch.',next:'ch4_final'}]); }
+        }},
+        { text:"Subdue him and demand Varek's location.", action:()=>{
+          gs.flags.coldwallCaptured=true;
+          showOutcome('social','Capture','Gatehouse','You get an arm around his throat...','good',`He tells you everything. Varek is in the great hall, drunk on victory. <span class="highlight">Intelligence gained.</span>`,[{text:'Tie him and work the winch.',next:'ch4_final'}]);
+        }},
+      ]
+    },
+    'ch4_gatehouse_alert': {
+      location:'Thornwall Keep — Gatehouse (Alert)',
+      text:`Guards are converging. You reach the gatehouse with boots pounding behind you. <strong>Coldwall</strong> is on his feet, sword drawn.<br><br>
+      <em>"Kill them. Now."</em>`,
+      choices:[
+        { text:'Fight through and work the winch.', action:()=>{
+          const dmg = isHeavy(c)?1:isGuard(c)?1:2; damage(dmg);
+          if(gs.hp>0){ gs.flags.coldwallDead=true; showOutcome('combat','Desperate Fight','Gatehouse','The fight is brutal...','bad',`You cut down Coldwall and his guards. <span style="color:#ff6060">-${dmg} HP</span>.`,[{text:'Open the gate — NOW.',next:'ch4_final'}]); }
+        }},
+        { text:'Barricade the door and work the winch fast.', action:()=>{
+          showOutcome('travel','Desperate Sprint','Gatehouse','You throw a table against the door...','neutral',`The door bends and splinters as you work the winch. It holds just long enough.`,[{text:'The gate opens.',next:'ch4_final'}]);
+        }},
+      ]
+    },
+    'ch4_final': {
+      badge:'fate',badgeText:'Chapter V: The Reckoning',
+      location:'Thornwall Keep — Great Hall',
+      text:`The main gate thunders open. Two hundred voices flood in like a tide.<br><br>
+      Varek's soldiers break. Most flee. And then — <strong>Lord Varek himself</strong> steps into the great hall. Grey-bearded, black plate armor scarred by a hundred battles.<br><br>
+      He looks at the chaos, looks at you, and laughs.<br><br>
+      <em>"So. They sent one. And one was enough to open my gate."</em> He draws a sword the length of a grown man's leg. <em>"Come then. Let's finish this properly."</em>`,
+      choices:[
+        { text:'Face him alone. This ends here.', next:'ch5_varek_duel' },
+        { text:'Stall him while the resistance surrounds him.', next:'ch5_varek_stall' },
+        { text:'Use something you gained on this journey.', next:'ch5_varek_item' },
+      ]
+    },
+    'ch5_varek_duel': {
+      location:'Great Hall — Final Duel',
+      text:`The hall empties. You and Varek circle each other on the rushes.<br><br>
+      He is slower than he looks — age has cost him something. But his power is immense.`,
+      choices:[
+        { text:'Match his strength head-on.', action:()=>{
+          const dmg = isHeavy(c)?1:isKnight(c)?1:isGuard(c)?1:2; damage(dmg);
+          if(gs.hp>0){ loadScene('ch5_victory'); }
+        }},
+        { text:'Play to your speed — exhaust him.', action:()=>{
+          const dmg = isRogue(c)||isKnight(c)?0:1;
+          if(dmg) damage(dmg);
+          if(gs.hp>0){ loadScene('ch5_victory'); }
+        }},
+        { text:'Exploit the gap in his left guard.', action:()=>{
+          showOutcome('combat','Decisive Blow','Great Hall','His left side — the old wound...','good',`A lance of pain across his face. <em>"...Well struck,"</em> he gasps, and falls.`,[{text:'Stand over him.',next:'ch5_varek_down'}]);
+        }},
+      ]
+    },
+    'ch5_varek_stall': {
+      location:'Great Hall',
+      text:`You call to him, circle, taunt — buying every second.<br><br>
+      <em>"Tell me, Varek — do you even remember the names of the villages you burned?"</em><br><br>
+      Rage flickers across his face. Good.`,
+      choices:[
+        { text:'Keep needling him as the resistance closes in.', action:()=>{
+          gs.flags.resistanceHelped=true;
+          showOutcome('combat','Encircled','Great Hall',"Lysa's fighters pour in behind him.",'good',`He realizes too late. Surrounded, even Varek sees the math. He lowers his sword. <em>"This is not over."</em> But for now, it is.`,[{text:'Accept his surrender.',next:'ch5_surrender'}]);
+        }},
+      ]
+    },
+    'ch5_varek_item': {
+      location:'Great Hall',
+      text:`You reach for something on your person — a gamble. But this whole journey has been one.`,
+      choices:[
+        { text:'Use the Rune Stone from the old shrine.', action:()=>{
+          if(hasItem('Rune Stone')){ showOutcome('fate','Old Magic','Great Hall','The rune stone blazes with cold blue light...','good',`Varek recoils. For just a moment the unshakeable warlord is afraid. In that moment, Lysa's arrow takes him in the throat.`,[{text:'Watch him fall.',next:'ch5_victory'}]); }
+          else { showOutcome('fate','Nothing','Great Hall',"You reach for it — but it's not there.",'bad',`You don't have it. Varek smirks. <em>"Empty hands, hero."</em>`,[{text:'Fight him the old way.',next:'ch5_varek_duel'}]); }
+        }},
+        { text:'Drink the Healing Draught now.', action:()=>{
+          if(hasItem('Healing Draught')){ heal(2); gs.inventory=gs.inventory.filter(i=>i!=='Healing Draught'); updateHUD();
+            showOutcome('fate','Restored','Great Hall','You drink it fast while circling.','good',`The warmth spreads. <span style="color:#90d060">+2 HP</span>. You face Varek at full strength.`,[{text:'Fight him.',next:'ch5_varek_duel'}]);
+          } else { showOutcome('fate','Nothing','Great Hall','You search your pack...','neutral',`You don't have it. Time to fight.`,[{text:'Draw your weapon.',next:'ch5_varek_duel'}]); }
+        }},
+      ]
+    },
+    'ch5_varek_down': {
+      location:'Great Hall — Varek Falls',
+      text:`He lies on the stones, chest still rising and falling. Lysa stands at the doorway.<br><br>
+      <em>"What do we do with him?"</em>`,
+      choices:[
+        { text:'Execute him. He will only raise another army.', action:()=>{ gs.flags.varekDead=true; loadScene('ch5_victory'); }},
+        { text:'Imprison him. Let the people decide his fate.', action:()=>{ gs.flags.varekCaptured=true; loadScene('ch5_victory'); }},
+        { text:'Exile him — cast him out with nothing.', action:()=>{ gs.flags.varekExiled=true; loadScene('ch5_victory'); }},
+      ]
+    },
+    'ch5_surrender': {
+      location:'Great Hall',
+      text:`Varek kneels — slowly, with the air of a man who has never done so before.<br><br>
+      Lysa steps forward. <em>"Lord Varek. In the name of the people of Vaelthorn — you are under arrest."</em>`,
+      choices:[{ text:'Stand witness.', action:()=>{ gs.flags.varekCaptured=true; loadScene('ch5_victory'); }}]
+    },
+    'ch5_victory': {
+      location:'Thornwall Keep — Dawn',
+      text:`By the time the sun rises, it is done.<br><br>
+      The resistance flag — a green tree on black cloth — flies over Thornwall. Soldiers lay down arms across the region.<br><br>
+      Lysa finds you on the battlements. <em>"You know they will write songs about this. About the one who opened the gate."</em><br><br>
+      You think of the road here — the wolves, the patrols, the choices made in dark corridors. None of it was certain.<br><br>
+      <em>"What will you do now?"</em> she asks.`,
+      choices:[
+        { text:'"Stay and help rebuild. Vaelthorn needs steady hands."', next:'ending_rebuild' },
+        { text:'"The road calls. There are other fires to put out."', next:'ending_wanderer' },
+        { text:'"Find whatever\'s still out there that needs fighting."', next:'ending_crusade' },
+      ]
+    },
+    'ending_rebuild': {
+      location:'Epilogue',
+      text:`You stay.<br><br>
+      It is slower work than battle — negotiating with councils, resettling refugees, rooting out Varek's sympathizers. But piece by piece, Vaelthorn breathes again.<br><br>
+      <strong>${c}</strong> of the ${CHARS[c].class}. Defender of Vaelthorn. Opener of Gates.<br><br>
+      Three years later, you are standing at the border of a new threat — but that is another story.`,
+      choices:[{ text:'The End. Play Again.', action:()=>location.reload() }]
+    },
+    'ending_wanderer': {
+      location:'Epilogue',
+      text:`You take your gold, your scars, and your legend, and walk back into the world.<br><br>
+      There is always another road. Another village burning, another tyrant growing fat on fear.<br><br>
+      A year later, a bard in a northern tavern sings of the hero of Thornwall. He does not know your name. You sit in the corner and do not correct him.`,
+      choices:[{ text:'The End. Play Again.', action:()=>location.reload() }]
+    },
+    'ending_crusade': {
+      location:'Epilogue',
+      text:`Something Lysa said about Varek's lieutenants stays with you. Grimshaw. Sera the sorceress. Coldwall.<br><br>
+      ${gs.flags.coldwallDead?'Coldwall is dead. But the others are still out there.':'Coldwall disappeared before the battle ended. He is still out there.'}<br><br>
+      <strong>${c}</strong> rides south at dawn with a list of names and a sharpened ${CHARS[c].flavor}.<br><br>
+      Vaelthorn is safe — for now. The war has only just begun.`,
+      choices:[{ text:'The End. Play Again.', action:()=>location.reload() }]
+    },
+    'death': { location:'—', text:'', choices:[] },
+  };
+
+  if(id === 'death'){ renderDeathScreen(); return; }
+  const scene = scenes[id];
+  if(!scene){ console.warn('Scene not found:',id); return; }
+  renderScene(scene);
+}
+
+function renderDeathScreen() {
+  const deaths = [
+    `The light fades from your eyes on foreign stone. Your ${CHARS[gs.name].flavor} falls from your grip.<br><br>They will not sing songs of your passing. There will be no songs at all — only the cold wind through empty halls, and the quiet creak of Varek's flag rising higher.`,
+    `You never see the killing blow. One moment you are fighting, and then — nothing. Just dark.<br><br>Somewhere, Vaelthorn burns on without you.`,
+    `Your wounds prove too grievous. You make it to the treeline before your legs give out.<br><br>The last thing you see is the silhouette of Thornwall Keep against a red sky.`,
+  ];
+  document.getElementById('scene-container').innerHTML = `
+    <div class="end-screen fade-in">
+      <div class="end-title death">⚔ You Have Fallen</div>
+      <p class="end-summary">${rand(deaths)}</p>
+      <p style="color:var(--text-dim);font-style:italic;margin-bottom:24px;">
+        ${gs.name} — ${gs.charClass} — fell with ${gs.gold} gold and ${gs.inventory.length>0?gs.inventory.join(', '):'nothing but their weapon'}.
+      </p>
+      <div class="btn-row">
+        <button class="btn btn-danger" onclick="location.reload()">Try Again</button>
+      </div>
+    </div>`;
+}
+
+const SCENE_ALIASES = { 'chapter2_fork':'ch2_fork' };
+const _origLoad = loadScene;
+window.loadScene = function(id) { _origLoad(SCENE_ALIASES[id]||id); };
+</script>
+</body>
+</html>
